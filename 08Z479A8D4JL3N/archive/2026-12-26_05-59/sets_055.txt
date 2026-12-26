@@ -1,0 +1,800 @@
+trojan://humanity@188.114.98.0:443/?type=ws&host=www.calmlunch.com&path=%2Fassignment&security=tls&sni=www.calmlunch.com#[TRJ] %3E%3E@outline_vpn::FR
+trojan://humanity@198.62.62.23:443/?type=tcp&security=tls&sni=www.calmlunch.com#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.62.62.23-0482
+trojan://humanity@199.181.197.111:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1#[TRJ] %3E%3E@ShadowsocksM::FR
+trojan://humanity@199.181.197.169:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1#[TRJ] %F0%9F%8F%A092@oneclickvpnkeys
+trojan://humanity@199.181.197.228:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1#[TRJ] %3E%3E@ShadowsocksM::FR (3)
+trojan://humanity@202.37.33.80:443/?type=ws&host=www.creationlong.org&path=%2Fassignment&security=tls&sni=www.creationlong.org#[TRJ] @internet_azad_2026 (28)
+trojan://humanity@208.103.161.170:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] %F0%9F%87%A9%F0%9F%87%AA@vmesskhodam (4)
+trojan://humanity@216.24.57.6:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] -%3EFR+(@DeamNet_Proxy) (62)
+trojan://humanity@216.24.57.7:443/?type=ws&host=www.creationlong.org&path=%2Fassignment&security=tls&sni=www.creationlong.org#[TRJ] -%3EPL+(@DeamNet_Proxy) (6)
+trojan://humanity@43.169.18.179:443/?type=ws&host=www.creationlong.org&path=%2Fassignment&security=tls&sni=www.creationlong.org#[TRJ] -%3E+(@DeamNet_Proxy) (3)
+trojan://humanity@45.130.125.0:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] @nekopingbot_7951
+trojan://humanity@45.130.125.160:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] @nekopingbot_5823
+trojan://humanity@45.130.125.76:443/?type=ws&host=www.calmlunch.com&path=%2Fassignment&security=tls&sni=www.calmlunch.com&alpn=http%2F1.1#[TRJ] -%3EFR+(@DeamNet_Proxy) (30)
+trojan://humanity@45.130.125.96:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] %F0%9F%9B%B8@V2ray_official (5)
+trojan://humanity@45.85.118.176:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1#[TRJ] -%3EFR+(@DeamNet_Proxy) (4)
+trojan://humanity@66.81.247.155:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] -%3EFR+(@DeamNet_Proxy) (120)
+trojan://humanity@8.6.112.0:443/?type=ws&host=www.multiplydose.com&path=%2Fassignment&security=tls&sni=www.multiplydose.com#[TRJ] %3E%3E@configshub2::NL
+trojan://humanity@8.6.112.6:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com&alpn=http%2F1.1&fp=chrome#[TRJ] @nekopingbot_5569
+trojan://humanity@89.116.46.68:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com#[TRJ] @nekopingbot_7495
+trojan://humanity@91.193.58.77:443/?type=ws&host=www.calmloud.com&path=%2Fassignment&security=tls&sni=www.calmloud.com#[TRJ] @V2raySup0%F0%9F%9A%80 (9)
+trojan://humanity@www.gossipglove.com:443/?type=ws&path=%2Fassignment&security=tls&sni=www.gossipglove.com&fp=chrome#[TRJ] %F0%9F%87%A8%F0%9F%87%A6Canada+-%3E+%F0%9F%87%AB%F0%9F%87%B7France+%E2%9A%A1@DeamNet_Proxy (3)
+trojan://humanity@www.multiplydose.com:443/?type=ws&path=%2Fassignment&security=tls&sni=www.multiplydose.com&fp=chrome#[TRJ] proxy (8)
+trojan://iGccGWTMHtoXtBhGYK4mogg7iIUhGbcvCf@64.176.65.85:443/?type=tcp&security=tls&fp=chrome#[TRJ] %F0%9F%A6%8491@oneclickvpnkeys
+trojan://iP7yrI79tI@172.67.175.40:443/?type=httpupgrade&host=iran.farsonline24.ir&path=%2F16730%2F%40M3HDIO1&security=tls&sni=iran.farsonline24.ir&fp=chrome#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs@5.222.50.86:443?alpn=http/1.1&fp=chrome&host=5.222.50.86&path=/connect/c793b4d749868ce5ebc23da06570f20e&security=tls&sni=5.222.50.86&type=ws#[TRJ] @V2ray_Collector
+trojan://idc117okt@103.176.78.153:443/?type=tcp&security=tls#[TRJ] %F0%9F%87%AE%F0%9F%87%A9ID-103.176.78.153-4344
+trojan://iwangjie@135.125.232.253:2053/?type=ws&path=%2F%3Fed%3D2560&security=tls&sni=nodes.830901.xyz#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-135.125.232.253-1390
+trojan://iwangjie@141.94.68.216:2053/?type=ws&path=%2F%3Fed%3D2560&security=tls&sni=nodes.830901.xyz#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-141.94.68.216-1389
+trojan://jDKgCAysZceRJ+IVv-t69w.p8%3DmB@172.238.237.107:19973/?type=tcp&security=tls&sni=www.vk.com&fp=chrome#[TRJ] %F0%9F%8E%8429@oneclickvpnkeys
+trojan://join-bede-daily-configs@104.18.41.190:8443/?type=ws&path=%2FTELEGRAM%3A%40Da...&security=tls&sni=kanale-daily-configs.blackoutconnection.ir#[TRJ] Aggregated
+trojan://join-bede-daily-configs@104.18.7.36:8443/?type=ws&host=kanale-daily-co...&security=tls&sni=kanale-daily-configs.blackoutconnection.ir#[TRJ] Aggregated
+trojan://join-bede-daily-configs@104.21.69.44:443/?type=ws&host=kanale-daily-configs.blackoutconnection.ir&path=%2FTELEGRAM%3A%40Daily_Configs%3Fed%3D2560&security=tls&sni=kanale-daily-configs.blackoutconnection.ir#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://join-bede-daily-configs@172.64.146.66:8443/?type=ws&host=kanale-daily-configs.blackoutconnection.ir&security=tls&sni=kanale-daily-configs.blackoutconnection.ir#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://kkzh2prsyr2ik47as615@64.94.95.118:57142/?type=tcp&security=tls&sni=64.94.95.118#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-64.94.95.118-4901
+trojan://lcGo9bOwOB8yC7oAAI.TC%3DrBFs6PfVgCeF@149.28.241.235:443/?type=tcp&security=tls#[TRJ] Dallas (United States)
+trojan://lcGo9bOwOB8yC7oAAI.TC%3DrBFs6PfVgCeF@45.32.195.168:443/?type=tcp&security=tls#[TRJ] Dallas (United States) (2)
+trojan://lcGo9bOwOB8yC7oAAI.TC%3DrBFs6PfVgCeF@45.32.198.247:443/?type=tcp&security=tls#[TRJ] Dallas (United States) (1)
+trojan://mainssh-niwrhf87@140.82.32.17:443/?type=grpc&serviceName=trojangrpc&security=tls&sni=getgrpc.mainssh.xyz#[TRJ] %F0%9F%87%A9%F0%9F%87%AADE-140.82.32.17-8909
+trojan://nEKYp2bQim@104.21.15.33:443/?type=httpupgrade&host=support.sabapardaziran.ir&path=%2F30662%2F%40M3HDIO1&security=tls&sni=support.sabapardaziran.ir#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://nsKBtW4V7LPHG5.iSySU8_pNM88Gkxz7eE@64.176.74.241:443/?type=tcp&security=tls#[TRJ] Warsaw (Poland) (2)
+trojan://nsKBtW4V7LPHG5.iSySU8_pNM88Gkxz7eE@64.176.75.134:443/?type=tcp&security=tls#[TRJ] Warsaw (Poland) (1)
+trojan://oZAugtgF5T@146.190.87.238:443/?type=ws&host=aka.ms&path=%2F&security=tls&sni=aka.ms#[TRJ] %F0%9F%87%B8%F0%9F%87%AC SG %7C %F0%9F%94%92 TROJAN %7C @mpmehi [1]
+trojan://pHLdtRnEC5stYZvt9GqMyMYx215AskPW@sw100.marshonet.store:8228/?type=grpc&serviceName=trgrpc&security=tls&sni=sw100.marshonet.store&alpn=h2&fp=random#[TRJ] @OutlineReleasedKey
+trojan://poTB9j1n12Tq@104.21.54.208:2053/?type=ws&path=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=tasnim.andishehnegariran.ir#[TRJ] %F0%9F%8F%81RELAY-104.21.54.208-1343
+trojan://psycho@104.21.112.1:443/?type=tcp&security=tls&sni=pSYcho.sUeX12.IR#[TRJ] %F0%9F%8F%81RELAY-104.21.112.1-4647
+trojan://psycho@104.21.80.1:443/?type=tcp&security=tls&sni=PSYchO.SueX12.Ir#[TRJ] %F0%9F%8F%81RELAY-104.21.80.1-4646
+trojan://qDVh0NalwefxyZlHh3Ni2JSlhErcuC3Wiq@91.233.8.138:443/?type=tcp&security=tls&sni=www.homelywebs.click#[TRJ] %F0%9F%87%A9%F0%9F%87%AADE-91.233.8.138-0143
+trojan://qQE5Yl3oU5@104.21.48.6:2087/?type=grpc&serviceName=%2F%F0%9F%86%94%40M3HDIO1&security=tls&sni=iran.farsonline24.ir&fp=chrome#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://qj1Dz1CJmFQRhWr1SP80aA@172.67.204.84:443/?type=grpc&serviceName=443trojan&security=tls&sni=cdn-21.gsmxreality.com#[TRJ] %F0%9F%8F%81RELAY-172.67.204.84-1856
+trojan://qmBSKnAl6LYi9%3Dz23Rs.Z@37.235.49.209:28099/?type=tcp&security=tls&sni=celestialcorset.crystalhamster.click#[TRJ] %F0%9F%87%AE%F0%9F%87%B8IS-37.235.49.209-0360
+trojan://r8CTEc4F7K@104.21.65.254:2083/?type=ws&security=tls&sni=speedtestneternanewsggffnetemailcloudflarecomexpresstvsoft98ir.expresstv.ggff....#[TRJ] Aggregated
+trojan://rYuChHcwQZskq9E0zdoR@103.45.245.208:2053/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#[TRJ] %F0%9F%87%AA%F0%9F%87%B8ES-103.45.245.208-0772
+trojan://rYuChHcwQZskq9E0zdoR@119.195.0.158:35342/?type=tcp&security=tls&sni=vpn5.rnmcnm.com#[TRJ] %F0%9F%87%B0%F0%9F%87%B7KR-119.195.0.158-0458
+trojan://s_WEN9lMmufG+qDIsn-4C7JOVAnDdbS3Ui@172.236.220.10:443/?type=tcp&security=tls&fp=chrome#[TRJ] %F0%9F%94%8A16@oneclickvpnkeys
+trojan://slch2024@104.18.2.108:8443/?type=ws&host=ocost-dy.wmlefl.cc&path=%2F&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] Channel id: @ShadowProxy66
+trojan://slch2024@104.18.3.108:8443/?type=tcp&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-104.18.3.108-0715
+trojan://slch2024@185.133.35.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%A7%F0%9F%87%B7BR-185.133.35.195-0685
+trojan://slch2024@185.135.9.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.135.9.195-0684
+trojan://slch2024@185.148.104.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.148.104.195-0683
+trojan://slch2024@185.148.105.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.148.105.195-0682
+trojan://slch2024@185.148.106.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.148.106.195-0681
+trojan://slch2024@185.148.107.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.148.107.195-0680
+trojan://slch2024@185.149.135.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.149.135.195-0679
+trojan://slch2024@185.156.19.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.156.19.195-0678
+trojan://slch2024@185.158.133.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.158.133.195-0677
+trojan://slch2024@185.159.247.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.159.247.195-0676
+trojan://slch2024@185.16.110.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-185.16.110.195-0689
+trojan://slch2024@185.162.228.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.162.228.195-0675
+trojan://slch2024@185.162.229.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.162.229.195-0674
+trojan://slch2024@185.162.230.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.162.230.195-0673
+trojan://slch2024@185.162.231.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.162.231.195-0672
+trojan://slch2024@185.170.166.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.170.166.195-0671
+trojan://slch2024@185.176.24.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.176.24.195-0669
+trojan://slch2024@185.176.26.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.176.26.195-0668
+trojan://slch2024@185.18.184.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.18.184.195-0688
+trojan://slch2024@185.18.250.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.18.250.195-0687
+trojan://slch2024@185.193.28.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.193.28.195-0667
+trojan://slch2024@185.193.29.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.193.29.195-0666
+trojan://slch2024@185.193.30.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.193.30.195-0665
+trojan://slch2024@185.193.31.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.193.31.195-0664
+trojan://slch2024@185.207.196.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.207.196.195-0663
+trojan://slch2024@185.207.197.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.207.197.195-0662
+trojan://slch2024@185.207.198.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.207.198.195-0661
+trojan://slch2024@185.207.199.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.207.199.195-0660
+trojan://slch2024@185.238.228.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.238.228.195-0658
+trojan://slch2024@185.251.80.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.251.80.195-0657
+trojan://slch2024@185.251.81.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.251.81.195-0656
+trojan://slch2024@185.7.240.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-185.7.240.195-0690
+trojan://slch2024@188.164.158.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.164.158.195-0650
+trojan://slch2024@188.164.158.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.164.158.87-0754
+trojan://slch2024@188.164.159.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.164.159.195-0649
+trojan://slch2024@188.164.159.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.164.159.87-0753
+trojan://slch2024@188.164.248.87:2096/?type=ws&path=%2FTelegram&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.164.248.87-0670
+trojan://slch2024@188.244.122.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.244.122.195-0647
+trojan://slch2024@188.244.122.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.244.122.87-0752
+trojan://slch2024@188.42.145.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.42.145.195-0651
+trojan://slch2024@188.42.88.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.42.88.195-0653
+trojan://slch2024@188.42.89.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-188.42.89.195-0652
+trojan://slch2024@190.93.244.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.244.195-0646
+trojan://slch2024@190.93.244.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.244.87-0751
+trojan://slch2024@190.93.245.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.245.195-0645
+trojan://slch2024@190.93.245.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.245.87-0750
+trojan://slch2024@190.93.246.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.246.195-0644
+trojan://slch2024@190.93.246.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.246.87-0749
+trojan://slch2024@190.93.247.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.247.195-0643
+trojan://slch2024@190.93.247.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-190.93.247.87-0748
+trojan://slch2024@192.0.54.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.0.54.195-0642
+trojan://slch2024@192.0.54.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.0.54.87-0747
+trojan://slch2024@192.0.63.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.0.63.195-0641
+trojan://slch2024@192.0.63.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.0.63.87-0746
+trojan://slch2024@192.169.220.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.220.195-0639
+trojan://slch2024@192.169.220.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.220.87-0744
+trojan://slch2024@192.169.221.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.221.195-0638
+trojan://slch2024@192.169.221.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.221.87-0743
+trojan://slch2024@192.169.222.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.222.195-0637
+trojan://slch2024@192.169.222.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.222.87-0742
+trojan://slch2024@192.169.223.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.223.195-0636
+trojan://slch2024@192.169.223.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.169.223.87-0741
+trojan://slch2024@192.200.160.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.200.160.195-0635
+trojan://slch2024@192.200.160.87:2096/?type=ws&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-192.200.160.87-0681
+trojan://slch2024@192.65.217.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-192.65.217.195-0640
+trojan://slch2024@192.65.217.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-192.65.217.87-0745
+trojan://slch2024@193.227.99.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-193.227.99.195-0631
+trojan://slch2024@193.227.99.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-193.227.99.87-0737
+trojan://slch2024@193.9.49.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-193.9.49.195-0634
+trojan://slch2024@193.9.49.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-193.9.49.87-0740
+trojan://slch2024@194.152.44.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.152.44.195-0624
+trojan://slch2024@194.152.44.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.152.44.87-0732
+trojan://slch2024@194.36.55.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.36.55.195-0628
+trojan://slch2024@194.36.55.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.36.55.87-0736
+trojan://slch2024@194.53.53.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.53.53.195-0627
+trojan://slch2024@194.53.53.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.53.53.87-0735
+trojan://slch2024@194.59.5.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.59.5.195-0626
+trojan://slch2024@194.59.5.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-194.59.5.87-0734
+trojan://slch2024@194.76.18.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%B0%F0%9F%87%BFKZ-194.76.18.195-0625
+trojan://slch2024@194.76.18.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%B0%F0%9F%87%BFKZ-194.76.18.87-0733
+trojan://slch2024@195.245.221.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.245.221.195-0616
+trojan://slch2024@195.245.221.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.245.221.87-0725
+trojan://slch2024@195.26.229.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.26.229.195-0619
+trojan://slch2024@195.26.229.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.26.229.87-0728
+trojan://slch2024@195.85.23.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.85.23.195-0618
+trojan://slch2024@195.85.23.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.85.23.87-0727
+trojan://slch2024@195.85.59.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.85.59.195-0617
+trojan://slch2024@195.85.59.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-195.85.59.87-0726
+trojan://slch2024@198.12.144.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.12.144.195-0615
+trojan://slch2024@198.12.144.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.12.144.87-0724
+trojan://slch2024@198.12.145.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.12.145.195-0614
+trojan://slch2024@198.12.145.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.12.145.87-0723
+trojan://slch2024@198.177.56.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.177.56.195-0606
+trojan://slch2024@198.177.56.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.177.56.87-0715
+trojan://slch2024@198.177.57.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.177.57.195-0605
+trojan://slch2024@198.177.57.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.177.57.87-0714
+trojan://slch2024@198.202.211.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.202.211.195-0604
+trojan://slch2024@198.202.211.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-198.202.211.87-0713
+trojan://slch2024@198.62.62.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.62.62.195-0613
+trojan://slch2024@198.71.188.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.188.195-0612
+trojan://slch2024@198.71.188.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.188.87-0721
+trojan://slch2024@198.71.189.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.189.195-0611
+trojan://slch2024@198.71.189.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.189.87-0720
+trojan://slch2024@198.71.190.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.190.195-0610
+trojan://slch2024@198.71.190.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.190.87-0719
+trojan://slch2024@198.71.191.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.191.195-0609
+trojan://slch2024@198.71.191.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.191.87-0718
+trojan://slch2024@198.71.232.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.232.195-0608
+trojan://slch2024@198.71.232.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.232.87-0717
+trojan://slch2024@198.71.233.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.233.195-0607
+trojan://slch2024@198.71.233.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.71.233.87-0716
+trojan://slch2024@199.181.197.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-199.181.197.195-0599
+trojan://slch2024@199.181.197.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-199.181.197.87-0708
+trojan://slch2024@199.34.228.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.228.195-0603
+trojan://slch2024@199.34.228.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.228.87-0712
+trojan://slch2024@199.34.229.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.229.195-0602
+trojan://slch2024@199.34.229.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.229.87-0711
+trojan://slch2024@199.34.230.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.230.195-0601
+trojan://slch2024@199.34.230.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.34.230.87-0710
+trojan://slch2024@199.68.156.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.68.156.195-0600
+trojan://slch2024@199.68.156.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-199.68.156.87-0709
+trojan://slch2024@205.233.181.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-205.233.181.195-0597
+trojan://slch2024@205.233.181.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-205.233.181.87-0706
+trojan://slch2024@209.46.30.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-209.46.30.195-0596
+trojan://slch2024@209.46.30.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-209.46.30.87-0705
+trojan://slch2024@209.94.90.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-209.94.90.195-0595
+trojan://slch2024@209.94.90.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-209.94.90.87-0704
+trojan://slch2024@212.183.88.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%A6%F0%9F%87%B9AT-212.183.88.195-0594
+trojan://slch2024@212.183.88.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%A6%F0%9F%87%B9AT-212.183.88.87-0703
+trojan://slch2024@213.182.199.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-213.182.199.195-0593
+trojan://slch2024@213.182.199.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-213.182.199.87-0702
+trojan://slch2024@213.241.198.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-213.241.198.195-0591
+trojan://slch2024@213.241.198.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-213.241.198.87-0701
+trojan://slch2024@216.205.52.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-216.205.52.195-0589
+trojan://slch2024@216.205.52.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8F%81RELAY-216.205.52.87-0699
+trojan://slch2024@216.24.57.195:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-216.24.57.195-0590
+trojan://slch2024@216.24.57.87:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-216.24.57.87-0700
+trojan://slch2024@www.visasoutheasteurope.com:2096/?type=tcp&security=tls&sni=ocost-dy.wmlefl.cc#[TRJ] %F0%9F%8C%B572@oneclickvpnkeys
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none#[TRJ] @V2ray_Collector
+trojan://t%3D59N%3DMo9Mri3fydoIizU9vBbePqKilHij@192.248.173.25:443/?type=tcp&security=tls#[TRJ] London (United Kingdom) (2)
+trojan://t%3D59N%3DMo9Mri3fydoIizU9vBbePqKilHij@45.32.176.168:443/?type=tcp&security=tls#[TRJ] London (United Kingdom) (3)
+trojan://t%3D59N%3DMo9Mri3fydoIizU9vBbePqKilHij@78.141.232.96:443/?type=tcp&security=tls#[TRJ] London (United Kingdom) (1)
+trojan://t5FsyeQXkNCY6eVGiqBXmPu4..jBEpNbak@38.60.220.65:443/?type=tcp&security=tls#[TRJ] %F0%9F%87%B0%F0%9F%87%B7KR-38.60.220.65-0160
+trojan://tUtK5TKdjxsPnOyritLtv8OQWHAK8f8yNR@130.94.94.15:443/?type=tcp&security=tls#[TRJ] %F0%9F%91%89%F0%9F%86%94@v2ray_configs_pool%F0%9F%93%A1%F0%9F%87%AE%F0%9F%87%A9%C2%AE%EF%B8%8FIndonesia%C2%A9%EF%B8%8FJakarta%F0%9F%85%BF%EF%B8%8Fping:234.73ms
+trojan://tXsBdKfoe9@104.25.145.188:2083/?type=ws&host=cpuhot.boshrachoice.ir.&path=%2FVPNTV20%40_TOP.COM.VPNTV20%40_TOP.COM.VPNTV20%40_TOP.COM%3Fed%3D2048&security=tls&sni=cpuhot.boshrachoice.ir.#[TRJ] 33%F0%9F%A7%BF@oneclickvpnkeys
+trojan://tb5PqFczGQ@104.16.83.43:443/?type=ws&host=DieGo.DIEgoMAraDOnA.iR.&path=%2F&security=tls&sni=DieGo.DIEgoMAraDOnA.iR.#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://telegram-id-privatevpns@35.180.36.215:22222/?type=tcp&security=tls&sni=trj.rollingnext.co.uk#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-35.180.36.215-8384
+trojan://tg-dns68@104.19.35.123:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@104.19.35.144:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@104.19.38.200:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@104.19.39.99:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@104.19.46.6:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@104.19.47.53:443/?type=ws&security=tls&sni=vip...#[TRJ] Aggregated
+trojan://tg-dns68@162.159.152.113:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.11:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.133:443/?type=ws&security=tls&sni=v...#[TRJ] Aggregated
+trojan://tg-dns68@162.159.152.134:443/?type=ws&security=tls&sni=v...#[TRJ] Aggregated
+trojan://tg-dns68@162.159.152.143:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.149:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.155:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.158:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-...
+trojan://tg-dns68@162.159.152.175:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.191:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.211:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org&alpn=h3&fp=randomized#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.219:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.223:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org&alpn=h3&fp=randomized#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.226:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org&alpn=h3&fp=randomized#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.228:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.231:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.23:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.27:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.39:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.3:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us...
+trojan://tg-dns68@162.159.152.42:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.44:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.66:443/?type=tcp&security=tls#[TRJ] Aggregated
+trojan://tg-dns68@162.159.152.85:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.88:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.91:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.152.96:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-u...
+trojan://tg-dns68@162.159.153.109:443/?type=tcp&security=tls#[TRJ] Aggregated
+trojan://tg-dns68@162.159.153.119:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.125:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.126:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.128:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.131:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.13:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.149:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.15:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.178:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.17:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.183:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.194:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.1:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.214:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.219:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.245:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.38:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.3:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.66:443/?type=tcp&security=tls&sni=vip.putata.e...#[TRJ] Aggregated
+trojan://tg-dns68@162.159.153.67:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.68:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.84:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-u...
+trojan://tg-dns68@162.159.153.86:443/?type=ws&host=vip.putata.eu.org&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.8:443/?type=tcp&security=tls&sni=vip.putata.eu.org#[TRJ] %F0%9F%8F%81RELAY-162.159.153.8-0292
+trojan://tg-dns68@162.159.153.90:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-dns68@162.159.153.96:443/?type=ws&host=vip.putata.eu.org&path=%2F%3Fed%3D2560&security=tls&sni=vip.putata.eu.org#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://tg-fq521free@198.62.62.67:443/?type=tcp&security=tls&sni=torjan.xn--xhq44j.eu.org#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-198.62.62.67-0622
+trojan://tg-fq521free@216.24.57.30:443/?type=tcp&security=tls&sni=torjan.xn--xhq44j.eu.org#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-216.24.57.30-0716
+trojan://trojan@109.234.211.66:2087/?type=tcp&security=tls&sni=store.timimi.dpdns.org#[TRJ] %F0%9F%8F%81RELAY-109.234.211.66-1797
+trojan://trojan@109.234.211.66:8443/?type=ws&host=store.timimi.dpdns.org&path=%2F&security=tls&sni=store.timimi.dpdns.org#[TRJ] %F0%9F%92%8D30@oneclickvpnkeys
+trojan://trojan@45.192.222.112:8443/?type=ws&host=store.timimi.dpdns.org&path=%2F%3Fed%3D2560&security=tls&sni=store.timimi.dpdns.org&fp=chrome#[TRJ] %F0%9F%87%AD%F0%9F%87%B0 %E5%85%B3%E6%B3%A8TG@dafei_di %E9%A6%99%E6%B8%AF 09
+trojan://trojan@91.193.58.0:443/?type=ws&path=%2F&security=tls&sni=wahaha.yingyangkuaixian.dpdns.org#[TRJ] %F0%9F%8F%81RELAY-91.193.58.0-0487
+trojan://tsuchiya@aa.ccmusic.jp:443/?type=tcp&security=tls#[TRJ] -%3EJP+(@DeamNet_Proxy) (3)
+trojan://ttfang@103.116.7.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-103.116.7.216-0689
+trojan://ttfang@103.133.1.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-103.133.1.216-0690
+trojan://ttfang@103.169.142.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-103.169.142.216-0692
+trojan://ttfang@14.102.228.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-14.102.228.194-0583
+trojan://ttfang@14.102.228.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-14.102.228.216-0584
+trojan://ttfang@14.102.229.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-14.102.229.194-0584
+trojan://ttfang@14.102.229.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-14.102.229.216-0585
+trojan://ttfang@20.235.105.146:443/?type=ws&path=%2F&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%AE%F0%9F%87%B3IN-20.235.105.146-0711
+trojan://ttfang@31.12.75.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.12.75.194-0587
+trojan://ttfang@31.12.75.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.12.75.216-0588
+trojan://ttfang@31.185.108.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.185.108.194-0589
+trojan://ttfang@31.185.108.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.185.108.216-0590
+trojan://ttfang@31.43.179.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.43.179.194-0588
+trojan://ttfang@31.43.179.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-31.43.179.216-0589
+trojan://ttfang@45.12.30.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.12.30.194-0591
+trojan://ttfang@45.12.30.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.12.30.216-0592
+trojan://ttfang@45.12.31.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.12.31.194-0592
+trojan://ttfang@45.12.31.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.12.31.216-0593
+trojan://ttfang@45.128.76.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.128.76.194-0611
+trojan://ttfang@45.128.76.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.128.76.216-0612
+trojan://ttfang@45.130.125.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.130.125.194-0612
+trojan://ttfang@45.130.125.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.130.125.216-0613
+trojan://ttfang@45.131.208.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.208.194-0617
+trojan://ttfang@45.131.209.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.209.194-0618
+trojan://ttfang@45.131.209.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.209.216-0619
+trojan://ttfang@45.131.210.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.210.194-0619
+trojan://ttfang@45.131.210.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.210.216-0620
+trojan://ttfang@45.131.211.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.211.194-0620
+trojan://ttfang@45.131.211.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.211.216-0621
+trojan://ttfang@45.131.4.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.4.194-0613
+trojan://ttfang@45.131.4.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.4.216-0614
+trojan://ttfang@45.131.5.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.5.194-0614
+trojan://ttfang@45.131.5.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.5.216-0615
+trojan://ttfang@45.131.6.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.6.194-0615
+trojan://ttfang@45.131.6.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.6.216-0616
+trojan://ttfang@45.131.7.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.7.194-0616
+trojan://ttfang@45.131.7.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.131.7.216-0617
+trojan://ttfang@45.135.235.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.135.235.194-0621
+trojan://ttfang@45.135.235.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.135.235.216-0622
+trojan://ttfang@45.142.120.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.142.120.194-0622
+trojan://ttfang@45.142.120.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.142.120.216-0623
+trojan://ttfang@45.146.201.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.146.201.194-0623
+trojan://ttfang@45.146.201.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.146.201.216-0624
+trojan://ttfang@45.149.12.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.149.12.194-0624
+trojan://ttfang@45.149.12.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.149.12.216-0625
+trojan://ttfang@45.153.7.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.153.7.194-0625
+trojan://ttfang@45.153.7.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.153.7.216-0626
+trojan://ttfang@45.196.29.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.196.29.216-0631
+trojan://ttfang@45.40.144.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.144.216-0594
+trojan://ttfang@45.40.145.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.145.194-0594
+trojan://ttfang@45.40.145.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.145.216-0595
+trojan://ttfang@45.40.146.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.146.194-0595
+trojan://ttfang@45.40.146.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.146.216-0596
+trojan://ttfang@45.40.147.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.147.194-0596
+trojan://ttfang@45.40.147.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.147.216-0597
+trojan://ttfang@45.40.148.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.148.194-0597
+trojan://ttfang@45.40.148.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.148.216-0598
+trojan://ttfang@45.40.149.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.149.194-0598
+trojan://ttfang@45.40.149.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.149.216-0599
+trojan://ttfang@45.40.150.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.150.194-0599
+trojan://ttfang@45.40.150.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.150.216-0600
+trojan://ttfang@45.40.151.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.151.194-0600
+trojan://ttfang@45.40.151.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.151.216-0601
+trojan://ttfang@45.40.152.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.152.194-0601
+trojan://ttfang@45.40.152.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.152.216-0602
+trojan://ttfang@45.40.153.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.153.194-0602
+trojan://ttfang@45.40.153.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.153.216-0603
+trojan://ttfang@45.40.154.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.154.194-0603
+trojan://ttfang@45.40.154.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.154.216-0604
+trojan://ttfang@45.40.155.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.155.194-0604
+trojan://ttfang@45.40.155.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-45.40.155.216-0605
+trojan://ttfang@45.67.215.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%B7%F0%9F%87%BARU-45.67.215.194-0605
+trojan://ttfang@45.67.215.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%B7%F0%9F%87%BARU-45.67.215.216-0606
+trojan://ttfang@45.8.211.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.8.211.194-0590
+trojan://ttfang@45.8.211.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.8.211.216-0591
+trojan://ttfang@45.80.108.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.80.108.194-0606
+trojan://ttfang@45.80.108.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.80.108.216-0607
+trojan://ttfang@45.80.110.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.80.110.194-0607
+trojan://ttfang@45.80.110.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.80.110.216-0608
+trojan://ttfang@45.80.111.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.80.111.194-0608
+trojan://ttfang@45.85.118.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.85.118.194-0609
+trojan://ttfang@45.85.118.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.85.118.216-0610
+trojan://ttfang@45.85.119.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.85.119.194-0610
+trojan://ttfang@45.85.119.216:2096/?type=ws&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-45.85.119.216-1044
+trojan://ttfang@46.202.30.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-46.202.30.216-0632
+trojan://ttfang@46.254.92.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-46.254.92.216-0633
+trojan://ttfang@46.254.93.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-46.254.93.216-0634
+trojan://ttfang@5.10.214.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.214.194-0573
+trojan://ttfang@5.10.214.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.214.216-0574
+trojan://ttfang@5.10.215.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.215.194-0574
+trojan://ttfang@5.10.215.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.215.216-0575
+trojan://ttfang@5.10.244.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.244.194-0575
+trojan://ttfang@5.10.244.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.244.216-0576
+trojan://ttfang@5.10.245.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.245.216-0577
+trojan://ttfang@5.10.246.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.246.194-0577
+trojan://ttfang@5.10.246.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.246.216-0578
+trojan://ttfang@5.10.247.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.247.194-0578
+trojan://ttfang@5.10.247.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.10.247.216-0579
+trojan://ttfang@5.175.141.194:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.175.141.194-0579
+trojan://ttfang@5.175.141.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-5.175.141.216-0580
+trojan://ttfang@50.62.172.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.172.216-0639
+trojan://ttfang@50.62.173.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.173.216-0640
+trojan://ttfang@50.62.174.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.174.216-0641
+trojan://ttfang@50.62.175.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.175.216-0642
+trojan://ttfang@50.62.194.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.194.216-0643
+trojan://ttfang@50.62.195.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.195.216-0644
+trojan://ttfang@50.62.198.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.198.216-0645
+trojan://ttfang@50.62.88.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.88.216-0635
+trojan://ttfang@50.62.89.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.89.216-0636
+trojan://ttfang@50.62.90.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.90.216-0637
+trojan://ttfang@50.62.91.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-50.62.91.216-0638
+trojan://ttfang@62.72.166.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-62.72.166.216-0646
+trojan://ttfang@63.141.128.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-63.141.128.216-0647
+trojan://ttfang@66.225.252.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-66.225.252.216-0650
+trojan://ttfang@66.235.200.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-66.235.200.216-0651
+trojan://ttfang@66.45.118.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-66.45.118.216-0648
+trojan://ttfang@66.81.247.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-66.81.247.216-0649
+trojan://ttfang@69.84.182.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-69.84.182.216-0652
+trojan://ttfang@72.167.230.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-72.167.230.216-0654
+trojan://ttfang@72.167.241.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-72.167.241.216-0655
+trojan://ttfang@72.167.242.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-72.167.242.216-0656
+trojan://ttfang@72.167.243.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-72.167.243.216-0657
+trojan://ttfang@72.167.25.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-72.167.25.216-0653
+trojan://ttfang@74.49.214.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-74.49.214.216-0658
+trojan://ttfang@74.49.215.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-74.49.215.216-0659
+trojan://ttfang@77.105.163.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-77.105.163.216-0663
+trojan://ttfang@77.232.140.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-77.232.140.216-0664
+trojan://ttfang@77.37.33.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-77.37.33.216-0660
+trojan://ttfang@77.74.228.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-77.74.228.216-0661
+trojan://ttfang@77.75.199.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-77.75.199.216-0662
+trojan://ttfang@80.93.202.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-80.93.202.216-0665
+trojan://ttfang@86.38.214.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-86.38.214.216-0666
+trojan://ttfang@88.216.66.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-88.216.66.216-0667
+trojan://ttfang@88.216.67.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-88.216.67.216-0668
+trojan://ttfang@88.216.69.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-88.216.69.216-0669
+trojan://ttfang@89.116.161.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-89.116.161.216-0671
+trojan://ttfang@89.116.180.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-89.116.180.216-0672
+trojan://ttfang@89.116.250.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-89.116.250.216-0673
+trojan://ttfang@89.116.46.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-89.116.46.216-0670
+trojan://ttfang@89.117.112.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-89.117.112.216-0674
+trojan://ttfang@91.206.71.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-91.206.71.216-0676
+trojan://ttfang@91.209.253.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-91.209.253.216-0677
+trojan://ttfang@92.243.74.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.243.74.216-0683
+trojan://ttfang@92.243.75.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.243.75.216-0684
+trojan://ttfang@92.53.188.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.53.188.216-0678
+trojan://ttfang@92.53.189.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.53.189.216-0679
+trojan://ttfang@92.53.190.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.53.190.216-0680
+trojan://ttfang@92.53.191.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.53.191.216-0681
+trojan://ttfang@92.60.74.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-92.60.74.216-0682
+trojan://ttfang@94.140.0.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-94.140.0.216-0685
+trojan://ttfang@94.247.142.216:2096/?type=ws&path=Telegram%F0%9F%87%A8%F0%9F%87%B3&security=tls&sni=ttfang.fange.me#[TRJ] %F0%9F%8F%81RELAY-94.247.142.216-0686
+trojan://tunnel-astrovpn_official028@45.112.192.29:8441?security=tls&alpn=http%2F1.1&host=45.112.192.29&headerType=none&type=tcp&sni=zula.ir.AstroVPN-official.AstroVPN-official.workers.dev.AstroVPN_Official.org.AstroVPN.com.AstroVPN_Official.xyz.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.AstroVPN_Official.monster.AstroVPN_OfficialJoinTelegram-------------AstroVPN_Official----------Join.ir#[TRJ] The Netherlands NK Telecom
+trojan://u.0c3S2V328E6hb8DVhZTNaIzFZX1+aY1J@38.60.226.48:443/?type=tcp&security=tls#[TRJ] Cairo (Egypt)
+trojan://uV8u9Q41e2@104.17.180.185:443/?type=ws&host=DieGo.DIEgoMAraDOnA.iR.&path=%2F&security=tls&sni=DieGo.DIEgoMAraDOnA.iR.#[TRJ] @Hope_Net-join-us-on-Telegram
+trojan://vip@104.18.27.94:443/?type=tcp&security=tls&sni=heihu...#[TRJ] Aggregated
+trojan://vpn@45.82.14.144:2025/?type=ws&path=%2F&security=tls&sni=dns.google.com#[TRJ] %F0%9F%87%B7%F0%9F%87%BARU-45.82.14.144-0625
+trojan://vs6f8hvt@104.17.246.203:2053/?type=ws&security=tls#[TRJ] Aggregated
+trojan://wp9IsiY82uQhcmgNC1eoBM@80.173.231.254:12420/?type=tcp&security=tls&sni=www.semanticstaplegun.click#[TRJ] %F0%9F%87%B3%F0%9F%87%B4NO-80.173.231.254-0361
+trojan://x3wOepOcT04FnR8YYF35pzSACDgRBa3CAe9qNalDCy6a2uE8Z7xlX3SSyZKDIj@154.17.24.29:443/?type=tcp&security=tls#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-154.17.24.29-4830
+trojan://x5cDfADabj@45.130.125.75:443/?type=ws&host=a.aananas.ir&path=%2F%3Fed%3D2048&security=tls&sni=a.aananas.ir&fp=chrome#[TRJ] @nekopingbot_7385
+trojan://xxoo@138.124.183.226:443/?type=tcp&security=tls#[TRJ] %F0%9F%87%AC%F0%9F%87%A7GB-138.124.183.226-2454
+trojan://xxoo@146.19.230.241:443/?type=tcp&security=tls#[TRJ] %F0%9F%87%AC%F0%9F%87%A7GB-146.19.230.241-2411
+trojan://yaml777@104.21.61.73:443/?type=ws&path=%2F&security=tls&sni=yaml7.ggff.net#[TRJ] %F0%9F%8F%81RELAY-104.21.61.73-0839
+trojan://zp630tdUuD@194.150.166.151:52047/?type=grpc&sni=aws.amazon.com&fp=chrome&security=reality&pbk=4o28aGSIz_r6Fa9sG7ZjgeT764t3bVJKmC9RDwIff38&sid=1abe0c286879#[TRJ] %F0%9F%93%A552@oneclickvpnkeys
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.155.158:443?sni=resources.nextjobopportunityandclaimyouridealrole.com&peer=resources.nextjobopportunityandclaimyouridealrole.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - DQECOM  216.152.155.158
+trojan://MiTiVPN@199.232.78.160:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  199.232.78.160
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.118.203:443?sni=blog.discovergreatjobsandadvanceyourcareer.com&peer=blog.discovergreatjobsandadvanceyourcareer.com&security=tls#[TRJ] US   TROJAN-TCP-TLS  66.163.118.203
+trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?sni=e2295065d9dfa0c4.valfena.ir&peer=e2295065d9dfa0c4.valfena.ir&security=tls#[TRJ] DE   TROJAN-TCP-TLS - Nerdscave  77.90.11.152
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?sni=static.anmbl.com&peer=static.anmbl.com&security=reality#[TRJ] GB   TROJAN-TCP-REALITY  31.76.102.62
+trojan://humanity@172.64.152.23:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  172.64.152.23
+trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&peer=107.174.218.92&security=tls#[TRJ] US   TROJAN-TCP-TLS - AS-COLOCROSSING  107.174.218.92
+trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?sni=office.net&peer=office.net&security=tls#[TRJ] FR   TROJAN-TCP-TLS  90.98.49.25
+trojan://MiTiVPN@185.31.18.255:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  185.31.18.255
+trojan://humanity@104.19.229.21:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.19.229.21
+trojan://nzrc4ma4087c1ukr@104.18.154.96:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.154.96
+trojan://3c4e10af98c30972@23.247.137.64:443?sni=n2.gladns.com&peer=n2.gladns.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - NATOLAB  23.247.137.64
+trojan://FDIypSwe64a3DA7un2R8DFjYXZO3NS05gKZTTOC8SxO0Fy3cqYg3EaFDA3ABaEYKNx39D@kuame.missionsec.us:443?sni=kuame.missionsec.us&peer=kuame.missionsec.us&security=tls#[TRJ] JP   TROJAN-TCP-TLS - Klayer LLC  93.93.246.88
+trojan://44e660b0ee21cf3ac66aee2c08af85d2@160.16.107.37:3169?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#[TRJ] JP   TROJAN-TCP-TLS - SAKURA Internet Inc.  160.16.107.37
+trojan://MiTiVPN@167.82.76.27:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  167.82.76.27
+trojan://mitivpn@188.114.97.6:443?sni=cdn.de.linko1.ir&peer=cdn.de.linko1.ir&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.97.6
+trojan://Mitivpn@167.82.101.251:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  167.82.101.251
+trojan://eadc39f6-48cf-4f35-b786-7d8606bb01a8@152.175.12.244:55619?sni=www.biliimg.com&peer=www.biliimg.com&security=tls#[TRJ] CL   TROJAN-TCP-TLS - TELEFONICA CHILE S.A.  152.175.12.244
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&peer=logical-kodiak.otter826.click&security=tls#[TRJ] JP   TROJAN-TCP-TLS - G-Core Labs S.A.  94.177.131.173
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&peer=43.156.36.253&security=tls#[TRJ] SG   TROJAN-TCP-TLS - Tencent Building, Kejizhongyi Avenue  43.156.36.253
+trojan://MiTiVPN@199.232.78.20:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  199.232.78.20
+trojan://ba74833c-8c0f-4dcd-8cbc-13e3c32d3765@185.236.233.111:2053?sni=ftp.debian.org&peer=ftp.debian.org&security=tls#[TRJ] NL   TROJAN-TCP-TLS - Pq Hosting Plus S.r.l.  185.236.233.111
+trojan://Mitivpn@151.101.110.219:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] JP   TROJAN-TCP-TLS - FASTLY  151.101.110.219
+trojan://nzrc4ma4087c1ukr@188.114.96.1:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.1
+trojan://humanity@45.130.125.96:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#[TRJ] SC   TROJAN-TCP-TLS - CLOUDFLARENET  45.130.125.96
+trojan://mitivpn@199.232.78.158:443?sni=global.fastly.com&peer=global.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  199.232.78.158
+trojan://MiTiVPN@167.82.96.58:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  167.82.96.58
+trojan://nzrc4ma4087c1ukr@188.114.96.4:2083?sni=dl2.rahetejarat.com&peer=dl2.rahetejarat.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.96.4
+trojan://UX82473651@87.121.33.206:443?sni=inviting-serval.otter826.click&peer=inviting-serval.otter826.click&security=tls#[TRJ] AU   TROJAN-TCP-TLS - G-Core Labs S.A.  87.121.33.206
+trojan://cMCQxnflDO@31.76.10.180:36508?security=none#[TRJ] GB   TROJAN-TCP-NTLS  31.76.10.180
+trojan://6ec301428255a78a1d826988d86cc87e@95.40.110.184:50887?sni=www.nintendogames.net&peer=www.nintendogames.net&security=tls#[TRJ] HK   TROJAN-TCP-TLS - AMAZON-02  95.40.110.184
+trojan://MiTiVPN@151.101.56.6:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  151.101.56.6
+trojan://humanity@185.18.250.252:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#[TRJ] CH   TROJAN-TCP-TLS - Cloudflare London, LLC  185.18.250.252
+trojan://humanity@104.18.32.47:443?sni=www.multiplydose.com&peer=www.multiplydose.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  104.18.32.47
+trojan://SoftNetConnect@83.228.230.226:2087?sni=www.yahoo.com&peer=www.yahoo.com&security=reality#[TRJ] CH   TROJAN-TCP-REALITY - Infomaniak Network SA  83.228.230.226
+trojan://MiTiVPN@151.101.56.7:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  151.101.56.7
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&peer=193.123.160.109&security=tls#[TRJ] JP   TROJAN-TCP-TLS - ORACLE-BMC-31898  193.123.160.109
+trojan://MiTiVPN@167.82.101.75:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  167.82.101.75
+trojan://humanity@8.47.69.0:443?sni=www.pleadcourt.org&peer=www.pleadcourt.org&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  8.47.69.0
+trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.149:443?security=tls#[TRJ] DE   TROJAN-TCP-TLS - ARISK-COMMUNICATIONS-INC  185.137.157.149
+trojan://humanity@141.193.213.11:443?sni=www.calmloud.com&peer=www.calmloud.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - Cloudflare London, LLC  141.193.213.11
+trojan://humanity@188.114.98.0:443?sni=www.calmlunch.com&peer=www.calmlunch.com&security=tls#[TRJ] XX   TROJAN-TCP-TLS - CLOUDFLARENET  188.114.98.0
+trojan://MiTiVPN@167.82.79.164:443?sni=ssl.fastly.com&peer=ssl.fastly.com&security=tls#[TRJ] US   TROJAN-TCP-TLS - FASTLY  167.82.79.164
+trojan://002023c45d18bca3eba2757bb683309a@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#[TRJ] CN
+trojan://02e653c9-7c93-46a9-999d-11834bd0c577@132.145.51.172:443?security=tls#[TRJ] %F0%9F%87%AC%F0%9F%87%A7GB-132.145.51.172-3756
+trojan://08964210-e7b8-11ec-95aa-1239d0255272@w12.udpgw.com:443?security=tls#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-172.104.177.105-6495
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@139.84.231.142:443?sni=explorecareerpathsandunlockprofessionalsuccesstoday.com&peer=explorecareerpathsandunlockprofessionalsuccesstoday.com&security=tls#[TRJ] @OutlineReleasedKey
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.121:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=www.unlockyourfuturefindyourperfectcareer.com#[TRJ] Join+Telegram:@Farah_VPN
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.114:443?security=tls#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-66.163.114.114-5987
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19225?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-2436
+trojan://0b2d98a4-25bc-3d9f-9694-9d1e929de8dd@120.226.39.25:19248?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-120.226.39.25-2433
+trojan://0b65bb06-6b28-487a-8e3c-820dda51e977@104.21.12.87:443?security=tls&sni=series-v1.samanehha.co&type=ws&path=/43xf5zgeApzDAfhOHq&Host=series-v1.samanehha.co#[TRJ] %F0%9F%8F%81RELAY-104.21.12.87-8952
+trojan://0cc6b4268dea0ba8@60.249.3.231:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.231-3626
+trojan://0f5e6d9a-49af-4bc0-b04b-503102382144@51.195.219.173:443?security=tls&sni=ukt1.sshocean.net#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-51.195.219.173-5394
+trojan://14bac0e43c849123ccb0fd0690f24316@118.253.167.243:59443?sni=tyy129.magiclampcloud.com&type=tcp#[TRJ] CN
+trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?security=tls&sni=15.235.197.4#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-15.235.197.4-8718
+trojan://182228812d1e0f23@60.249.3.229:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.229-3765
+trojan://182228812d1e0f23@60.249.3.230:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.230-3708
+trojan://2223970e6a0b8ad289d3c43dd85dd2c9@167.82.101.159:443?mode=auto&security=tls&alpn=h2&extra={#[TRJ] Aggregated
+trojan://255c924c-1314-4084-9a9e-1d1a82a5cf49@us2.trojanvh.xyz:80?security=tls#[TRJ] %F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.216-2159
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@103.135.103.229:443?security=tls#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-103.135.103.229-2710
+trojan://265f092f-418b-30c9-a479-4800fd44dd19mielink@23.145.24.30:443?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-23.145.24.30-2696
+trojan://28d98f761aca9d636f44db62544628eb@45.66.134.219:443?security=tls#[TRJ] %F0%9F%87%A6%F0%9F%87%AAAE-45.66.134.219-5325
+trojan://2a9ba60d-10ce-4f79-97e7-817334456195@3.85.62.200:54527?security=tls&sni=tr7.tgcunzhang.xyz#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-3.85.62.200-3369
+trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?type=tcp#[TRJ] CN
+trojan://39386ab3-db28-468f-b87b-471f4ab7ca1c@170.64.130.150:443?security=tls&sni=$trxn.ballistics.top#[TRJ] %F0%9F%87%A6%F0%9F%87%BAAU-170.64.130.150-2741
+trojan://3a2c0c6c-9ee5-c05f-c951-fcd73831983e@138.2.115.240:443?security=tls#[TRJ] %F0%9F%87%B0%F0%9F%87%B7KR-138.2.115.240-3573
+trojan://3gLlCYBipVwr6Y5F@92.118.149.85:443?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%BFCZ-92.118.149.85-3667
+trojan://3ig0ulsvoo9t4f6s@194.110.24.28:8080?path=%2Fsksshkssosshsbzhzka&security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&host=194.110.24.28&fp=chrome&ech=AGD%2BDQBcAAAgACDE8nxEtBIFPqpAyYmA5okPIiN%2BhSyLr2IYwtwFnto5aQAkAAEAAQABAAIAAQADAAIAAQACAAIAAgADAAMAAQADAAIAAwADAA0xOTQuMTEwLjI0LjI4AAA%3D&type=ws&allowInsecure=0&sni=194.110.24.28#[TRJ] %F0%9F%87%AE%F0%9F%87%B7194261 %7C %E2%9A%A1%EF%B8%8FTelegram = t.me/SOSkeyNET
+trojan://40c89b10235c40321e7a3cef82b53a03@trs16.bolab.net:22?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-153.127.215.49-3580
+trojan://463f7453753f4d47@ikr200.zxom.eu.org:20045?encryption=chacha20#[TRJ] @V2ray_Collector
+trojan://4d111af8-5078-37e0-a583-34155f60b32c@152.70.143.228:44302?security=tls#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-152.70.143.228-2575
+trojan://4f2c305b-9a03-4493-b3e4-2dff2f1af8c9@141.95.61.209:1145?security=tls#[TRJ] %F0%9F%87%AB%F0%9F%87%B7FR-141.95.61.209-3394
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:46424?security=tls&sni=de.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.15-1099
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.15-1092
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:45553?security=tls&sni=ch.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.90-0868
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:46424?security=tls&sni=de.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.90-0890
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:48697?security=tls&sni=gh.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.90-0859
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.91:46424?security=tls&sni=de.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.91-1089
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.92:45619?security=tls&sni=fr.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.92-0877
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.92:46424?security=tls&sni=de.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.92-1091
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:45553?security=tls&sni=ch.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.93-0885
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:45619?security=tls&sni=fr.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.93-0878
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.93-1107
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:48697?security=tls&sni=gh.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.93-0855
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:41943?security=tls&sni=az.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.94-0879
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:45553?security=tls&sni=ch.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.94-0872
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:45619?security=tls&sni=fr.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.94-0866
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.94-0876
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.96-1108
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:46424?security=tls&sni=de.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.97-0887
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.97-1093
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.98:45619?security=tls&sni=fr.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.98-0850
+trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:47909?security=tls&sni=is.01.naiun.bilibili.com#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-188.253.12.99-1094
+trojan://521314@118.218.10.159:443?type=ws&security=tls&path=%2F&host=hhtj.hhllfly.kdns.fr&sni=hhtj.hhllfly.kdns.fr&insecure=0&allowInsecure=0#[TRJ] RELAY
+trojan://54080134-2cba-4535-8599-95650bd9aa54@152.67.160.174:443?security=tls#[TRJ] %F0%9F%87%AE%F0%9F%87%B3IN-152.67.160.174-1862
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:443?security=tls&sni=pl1.trojanvh.xyz#[TRJ] %F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-3827
+trojan://555034c8-6420-45d0-893c-905c02342150@51.83.186.142:80?security=tls&sni=pl1.trojanvh.xyz#[TRJ] %F0%9F%87%B5%F0%9F%87%B1PL-51.83.186.142-4856
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.173.255.21:443?security=tls&sni=sbank.ir#[TRJ] %F0%9F%87%BB%F0%9F%87%B3VN-103.173.255.21-3908
+trojan://5623be5f-c9da-4511-81a9-b4b39b16edae@103.195.236.24:443?security=tls#[TRJ] %F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-3533
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?security=tls#[TRJ] %F0%9F%87%B2%F0%9F%87%BEMY-47.250.84.25-0617
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@103.97.91.17:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=la.freeguard.org#[TRJ] NG
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@104.160.44.203:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=la14.freeguard.org#[TRJ] US
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@113.20.12.98:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=ca.freeguard.org#[TRJ] US
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@152.53.80.195:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=abr2.freeguard.org#[TRJ] US
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@158.247.222.240:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=kr.freeguard.org#[TRJ] KR
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@23.106.44.14:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=sj6.freeguard.org#[TRJ] US
+trojan://600421cf-11d7-429f-a65b-c30397f1bc03@38.180.35.145:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=bu2.freeguard.org#[TRJ] RO
+trojan://607b0b8b84b34c30d28be76fd6be439d@tyy129.magiclampcloud.com:59443?type=tcp#[TRJ] CN
+trojan://61605c66-6d41-4b9d-a496-b9898f3f95d0@jp-h1.sshub.xyz:443?security=tls#[TRJ] %F0%9F%87%A9%F0%9F%87%AADE-157.90.33.73-3675
+trojan://6711c6cf-847a-4177-b059-55f519b09de4@103.173.155.72:38000?security=tls#[TRJ] %F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-5504
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=%2Fus-gllc%40ThePackageCom#[TRJ] RELAY
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&insecure=0&allowInsecure=0&type=ws&host=space.byu.id.yxls.eu.cc&path=/us-gllc@ThePackageCom#[TRJ] []t.me/ConfigsHub
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.101:443?security=tls&sni=space.byu.id.yxls.eu.cc&type=ws&path=/us-gllc&Host=space.byu.id.yxls.eu.cc#[TRJ] %F0%9F%8F%81RELAY-104.16.72.101-0904
+trojan://6c862415-30d2-4813-8e49-42e99a0bd415@104.16.72.70:443?path=%2Fus-gllc&security=tls&insecure=0&host=space.byu.id.yxls.eu.cc&type=ws&allowInsecure=0&sni=space.byu.id.yxls.eu.cc#[TRJ] RELAY
+trojan://6f0a9d0fa39d65fa@5.44.249.43:3389?security=tls#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-5.44.249.43-6614
+trojan://6f6ae34d-fe7f-4ca1-a912-ecc01386bdc4@103.173.155.72:28443?security=tls#[TRJ] %F0%9F%87%BB%F0%9F%87%B3VN-103.173.155.72-5391
+trojan://7166e17c-286a-4aca-8383-250506f4e1d3@bauhinia01.abzoones.xyz:36501?security=tls#[TRJ] %F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.142-6279
+trojan://73658d71-be45-4495-bc3e-e69d36ce73b5@103.234.53.23:50014?security=tls&sni=telewebion.com#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-103.234.53.23-8999
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@155.248.172.87:28443?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-155.248.172.87-3567
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@210.0.158.220:28443?security=tls#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-210.0.158.220-3875
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@212.90.123.130:28443?security=tls#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-212.90.123.130-3766
+trojan://790c6741-ea40-4af2-99e5-8eaf193d8acc@159.69.25.32:2053?security=tls&sni=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id&type=ws&path=%2Ftr%2FxgIpW572ghv1vWk0aW9%3Fed%3D2560&Host=wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id#[TRJ] RELAY
+trojan://7ac49a893e0bd10c@60.249.3.228:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-60.249.3.228-3739
+trojan://7b06d22a8a7c764f@211.72.35.154:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.154-3722
+trojan://7b06d22a8a7c764f@211.72.35.156:3389?security=tls#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-211.72.35.156-3815
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10820?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5607
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.2:10824?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.2-5623
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10819?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5602
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.3:10823?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.3-5621
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10825?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5606
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.4:10826?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.4-5614
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10823?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5616
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.5:10826?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.5-5610
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10820?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5594
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.6:10824?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.6-5597
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10819?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5613
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10821?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5612
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10822?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5595
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.7:10823?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.7-5593
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10819?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5618
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.8:10825?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.8-5596
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10819?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5611
+trojan://7d223bae-e183-4bf6-89c3-e327b15df490@183.236.51.9:10824?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%B3CN-183.236.51.9-5600
+trojan://7dafe71e-2be6-302f-bdfc-e6319a3299bc@15.204.20.229:443?security=tls#[TRJ] %F0%9F%87%BA%F0%9F%87%B8US-15.204.20.229-5481
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:13320?security=tls&sni=d.usj1.cat.bilibili.com#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-216.23.108.78-1133
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:50888?security=tls&sni=d.usj1.cat.bilibili.com#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-216.23.108.78-0896
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@d1.catcat321.com:56168?security=tls&sni=d.usj1.cat.bilibili.com#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-216.23.108.78-1113
+trojan://7x42LetRa0@106.180.225.69:1443?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-106.180.225.69-5326
+trojan://8078dd51-d4d9-4024-89df-50e358a00a54@103.195.236.24:443?security=tls#[TRJ] %F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-4672
+trojan://8697fe6b-1lWNFc1RmRBNk5NQU5KSnga3fa58ac5a3ef0-b4ab-11eb-b65e-1239d0255272@185.44.76.188:443?security=tls#[TRJ] %F0%9F%87%AC%F0%9F%87%A7GB-185.44.76.188-5395
+trojan://8A613C3A-E24E-18C2-4B5E-CB104D83C88C@oss-cn-guangzhou.westdatacloud.xyz:20015?security=tls#[TRJ] %F0%9F%87%AD%F0%9F%87%B0HK-8.217.195.68-5227
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@ch12.yukiss.eu.org:18818?security=tls#[TRJ] %F0%9F%87%A8%F0%9F%87%ADCH-152.67.71.149-3530
+trojan://8a03bc28-2a33-42c4-be59-30464dbb9954@mel12.yukiss.eu.org:18818?security=tls#[TRJ] %F0%9F%87%A6%F0%9F%87%BAAU-168.138.8.86-3616
+trojan://8aab51da-6b67-4bd2-b6e6-5ab3008cf53e@jp.iamnotagoodman.com:443?security=tls#[TRJ] %F0%9F%87%A9%F0%9F%87%AADE-157.90.33.74-6583
+trojan://8deb189a-3aed-4865-843b-b72dae954c46@144.31.252.100:8443?path=%2F&security=tls&insecure=0&host=api.85s.me&type=ws&allowInsecure=0&sni=api.85s.me#[TRJ] RELAY
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#[TRJ] %F0%9F%87%B9%F0%9F%87%BCTW-61.224.127.91-0624
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@133.167.100.203:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-133.167.100.203-3688
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@219.94.250.108:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-219.94.250.108-3990
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@49.212.221.47:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-49.212.221.47-3562
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.chernigov.ua:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-152.175.36.33-3831
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kherson.ua:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.179-3682
+trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.tokyometropolis.kyiv.ua:2053?security=tls#[TRJ] %F0%9F%87%AF%F0%9F%87%B5JP-152.175.38.29-3804
+trojan://970cff306f67f10cb3aa6cad2f73c2e2@ja262.magiclampcloud.cn:59443?allowInsecure=0&sni=ja262.magiclampcloud.cn&type=tcp#[TRJ] CN
+trojan://973ef350-f6a5-11ec-9274-1239d0255272@trojan2.udpgw.com:443?security=tls#[TRJ] %F0%9F%87%B8%F0%9F%87%ACSG-128.199.185.211-6490
+trojan://9c822f05-cfdc-479a-9534-60f3d4127435@138.2.113.248:443?security=tls#[TRJ] %F0%9F%87%B0%F0%9F%87%B7KR-138.2.113.248-1836
+trojan://pkj3BBnG2NE4wD-72SwgzNcfaHSes-dr@191.44.113.95:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=firefox&type=tcp&sni=16.img.avito.st&sid=43dcff53849b81e6#[TRJ] [1424][PL][0][TROJAN][None][shh_proxy][2026-09-23][2026-12-25 03:41]
+trojan://pkj3BBnG2NE4wD-72SwgzNcfaHSes-dr@194.93.61.120:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=edge&type=tcp&sni=16.img.avito.st&sid=43dcff53849b81e6#[TRJ] [1425][NL][0][TROJAN][None][shh_proxy][2026-09-23][2026-12-25 03:41]
+trojan://8OXD5VVt8s@176.32.39.29:443?security=tls&sni=journalofbigdata.springeropen.com&fp=&type=tcp#[TRJ] 86. TROJAN %7C SNI: journalofbigdata.springeropen.com %7C CIDR: ? %7C TG: @wlrustg
+trojan://bDDJrvVT@223.113.54.185:5395?security=tls&type=tcp&headerType=none#[TRJ] [15002][CN][0][SS][None][mftizi][2024-09-02][2026-12-25 03:41]
+trojan://moist@59.124.90.154:32495?security=tls&sni=trojan.freenods.sbs&type=ws&host=trojan.freenods.sbs&path=%2F%3Fed%3D2560#[TRJ] [15020][TW][0][SS][None][mftizi][2024-08-22][2026-12-25 03:41]
+trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#[TRJ] [15493][FI][0][SS][None][free1_vpn][2026-12-10][2026-12-25 03:41]
+trojan://c4da094b-3487-4607-b703-bc380ea3f461@aafrtpfxr.twl01i9zjfegelp.5xfsur8v62.gosdk.xyz:27201?security=tls&sni=q08m.vgraxiw73s.hasyaf.cn&type=tcp&headerType=none#[TRJ] [15017][DE][0][SS][None][mftizi][2024-11-15][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.114.45:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=cdn.findconnectwithemployersandbuildprofessionalnetwork.com#[TRJ] [15436][US][0][SS][None][vpn_tehran][2026-11-08][2026-12-25 03:41]
+trojan://5b4becce-5739-483f-97ec-68b81a855d68@naiu-sg.05vr9nyqg5.download:13030?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15035][UnResolvedDomains][0][SS][None][mftizi][2024-10-28][2026-12-25 03:41]
+trojan://8d4a8689-e8fd-4405-9834-3f812c528db0@naiu-other.05vr9nyqg5.download:13036?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15031][UnResolvedDomains][0][SS][None][mftizi][2024-10-17][2026-12-25 03:41]
+trojan://d6d86a97-2bef-4f89-9527-ce2003377677@naiu-hk.05vr9nyqg5.download:13007?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15005][UnResolvedDomains][0][SS][None][mftizi][2024-07-23][2026-12-25 03:41]
+trojan://5b4becce-5739-483f-97ec-68b81a855d68@naiu-other.05vr9nyqg5.download:13036?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15026][UnResolvedDomains][0][SS][None][mftizi][2024-11-03][2026-12-25 03:41]
+trojan://8d4a8689-e8fd-4405-9834-3f812c528db0@naiu-other.05vr9nyqg5.download:13035?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15000][UnResolvedDomains][0][SS][None][mftizi][2024-10-12][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.85:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=cdn.connectingpeoplewithgreatjobs.com#[TRJ] [15504][CA][0][SS][None][vpn_tehran][2026-11-15][2026-12-25 03:41]
+trojan://6x8HcghsjS@103.214.68.57:10003?sni=yes998.chickenkiller.com#[TRJ] [15207][JP][0][SS][None][yaney_01][2024-01-18][2026-12-25 03:41]
+trojan://b264982e-e333-4085-ac04-406afef23455@naiu-jp.05vr9nyqg5.download:13012?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15014][UnResolvedDomains][0][SS][None][mftizi][2024-11-07][2026-12-25 03:41]
+trojan://moist@154.197.121.253:443?security=tls&sni=trojan.freenods.sbs&type=ws&host=trojan.freenods.sbs&path=%2F%3Fed%3D2560#[TRJ] [15032][JP][0][SS][None][mftizi][2024-07-03][2026-12-25 03:41]
+trojan://5bae27f5-3b8e-48f3-b91f-30fc680ea78f@103.154.63.16:443?sni=lienquan.garena.vn#[TRJ] [15525][VN][0][SS][None][yaney_01][2024-01-18][2026-12-25 03:41]
+trojan://5f27eb67-a1ea-43a3-9a33-8d85d61b9574@52.231.36.138:443?security=tls&sni=krnode01.oportal.cc&type=tcp&headerType=none#[TRJ] [14997][KR][0][SS][None][mftizi][2024-08-02][2026-12-25 03:41]
+trojan://26e159d2-ec3a-4005-97c7-eb480bab096d@aafrtpfxr.hkl01i9zjfegelp.5xfsur8v62.gosdk.xyz:27101?security=tls&sni=q08m.vgraxiw73s.hasyaf.cn&type=tcp&headerType=none#[TRJ] [15015][DE][0][SS][None][mftizi][2024-11-16][2026-12-25 03:41]
+trojan://5b4becce-5739-483f-97ec-68b81a855d68@naiu-jp.05vr9nyqg5.download:13011?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [14998][UnResolvedDomains][0][SS][None][mftizi][2024-10-26][2026-12-25 03:41]
+trojan://cf8c51d3-e692-46a6-b351-4c5ef0b5efc3@naiu-jp.05vr9nyqg5.download:13017?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15029][UnResolvedDomains][0][SS][None][mftizi][2024-09-23][2026-12-25 03:41]
+trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=%2F%3FTelegram---bored_vpn---bored_vpn---bored_vpn---bored_vpn&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#[TRJ] [15374][DE][0][SS][None][mehrosaboran][2026-12-20][2026-12-25 03:41]
+trojan://de4a493f-5fd9-46e7-bde2-46b9cc3a6d9b@103.6.220.71:21042?security=tls&sni=k3.tudou211.com&type=tcp&headerType=none#[TRJ] [15033][CN][0][SS][None][mftizi][2024-08-14][2026-12-25 03:41]
+trojan://5b4becce-5739-483f-97ec-68b81a855d68@naiu-jp.05vr9nyqg5.download:13013?security=tls&sni=cloudflare.node-ssl.cdn-alibaba.com&type=tcp&headerType=none#[TRJ] [15036][UnResolvedDomains][0][SS][None][mftizi][2024-10-29][2026-12-25 03:41]
+trojan://MITIVpN@151.101.56.7:443?security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---ss--s---mitivpn-22e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [557][GB][0][TROJAN][None][nofiltering2][2026-09-24][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@150.230.212.247:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1049][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MItIVPN@199.232.78.160:443?security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---ss--s---mitivpn-55e.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [565][US][0][TROJAN][None][prrofile_purple][2026-09-24][2026-12-25 03:41]
+trojan://MiTiVPN@146.75.57.160:443?type=ws&host=Abu.ac.ir&path=/—@MiTiVPN—@MiTiVPN&security=tls&fp=chrome&sni=cdn.akamai.steamstatic.com&alpn=http/1.1&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e#[TRJ] [605][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@211.49.57.178:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1103][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://4_VfP9fKaM-3LpSVvoZuc_WUzLoCdHaA@de8.dedushka.top:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=de8.dedushka.top#[TRJ] [158][DE][0][TROJAN][None][Outline_Vpn][2026-10-21][2026-12-25 03:41]
+trojan://de5a47b3e2@198.244.252.93:443?security=tls&sni=uk1.connecton.surf&type=tcp#[TRJ] [980][GB][0][TROJAN][None][VPNGate_Config][2023-09-29][2026-12-25 03:41]
+trojan://xxoo@us.blazeppn.info:443?security=tls&sni=telewebion.com#[TRJ] [1558][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://cc05b267-2e17-4e73-92f0-2cf603aa5997@146.56.179.67:40005?security=tls#[TRJ] [943][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://Mitivpn@151.101.110.219:443?path=%2Fde%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=3-mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [671][US][0][TROJAN][None][prrofile_purple][2026-06-26][2026-12-25 03:41]
+trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#[TRJ] [505][DE][0][TROJAN][None][proxy_mtm][2026-12-10][2026-12-25 03:41]
+trojan://humanity@www.multiplydose.com:443?path=%2Fassignment&security=tls&fp=chrome&type=ws&sni=www.multiplydose.com#[TRJ] [1313][DE][0][TROJAN][None][CUSTOMVPNSERVER][2026-01-31][2026-12-25 03:41]
+trojan://TJCfE7Mx2YcA8kX8zg@jp3.chuqiangtou.net:4003?security=tls&type=tcp&headerType=none#[TRJ] [733][UnResolvedDomains][0][TROJAN][None][ovpn2][2023-06-19][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.112.242:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=resources.unlockyourfuturefindyourperfectcareer.com#[TRJ] [54][US][0][TROJAN][None][vpn_tehran][2026-11-09][2026-12-25 03:41]
+trojan://e8c1ab3c-89b3-4933-92df-682e6dce7819@152.67.98.30:443?security=tls#[TRJ] [1012][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://h3ilje76tkhrajug@172.67.182.229:2083?path=%2F&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=nl1.xnetaro.ir#[TRJ] [1162][US][0][TROJAN][None][shh_proxy][2026-10-03][2026-12-25 03:41]
+trojan://humanity@162.159.17.189:443?path=%2Fassignment&security=tls&insecure=0&host=www.multiplydose.com&type=ws&allowInsecure=0&sni=www.multiplydose.com#[TRJ] [1224][US][0][TROJAN][None][hopev2ray][2026-06-11][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.152:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=learn.connectingpeoplewithgreatjobs.com#[TRJ] [42][CA][0][TROJAN][None][vpn_tehran][2026-11-08][2026-12-25 03:41]
+trojan://xSYy8KOpEyOjgaNFCeC3a72DS6wBAcz90pDZRRSXnxquIFZlT5433ClYD38aeA@45.64.22.55:443?security=tls&sni=yokoha.freetrade.link#[TRJ] [1542][MO][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@158.180.71.69:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1064][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://m%69tivpn@167.82.64.7:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%3F28&security=tls&alpn=http%2F1.1&insecure=0&host=m%69tivpn-mitivpn--m%69tivpn.global.ssl.fastly.net&fp=firefox&type=ws&allowInsecure=0&sni=steamstatic.com#[TRJ] [1351][US][0][TROJAN][None][mehrosaboran][2026-11-22][2026-12-25 03:41]
+trojan://Hu4CFM0wJ3@38.150.13.140:57063?security=tls&sni=38.150.13.140#[TRJ] [500][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://shenmegui@185.49.33.47:8461?security=tls&sni=$jp.swiftfalcon.app#[TRJ] [1437][GB][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls#[TRJ] [929][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@104.253.175.16:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1025][HK][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@141.164.51.88:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1040][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://TJCfE7Mx2YcA8kX8zg@jp2.chuqiangtou.net:4003?security=tls&type=tcp&headerType=none#[TRJ] [732][UnResolvedDomains][0][TROJAN][None][ovpn2][2023-06-19][2026-12-25 03:41]
+trojan://telegram-id-directvpn@13.49.224.224:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1448][SE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://telegram-id-privatevpns@54.93.240.151:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1510][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://bb5b1337-fa9e-4e00-b8c6-1110e626171d@119.247.119.212:443?security=tls&sni=sg-01.tiktokcdn.top#[TRJ] [860][HK][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@151.101.1.242:443?path=%2Fde%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=www.f6r.ir&fp=chrome&type=ws&allowInsecure=0&sni=www.f6r.ir#[TRJ] [613][US][0][TROJAN][None][prrofile_purple][2026-06-25][2026-12-25 03:41]
+trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.128:443?security=tls#[TRJ] [986][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#[TRJ] [470][DE][0][TROJAN][None][flyv2ray][2026-12-20][2026-12-25 03:41]
+trojan://BSs5IAVMQdYuykvDsOYZoa6gNPSGBjAbLL@185.126.236.44:443?security=tls&sni=www.mesaly.click#[TRJ] [461][AT][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@151.101.193.242:443?path=%2Fusa%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=f6r.ir&fp=chrome&type=ws&allowInsecure=0&sni=f6r.ir#[TRJ] [620][US][0][TROJAN][None][prrofile_purple][2026-06-24][2026-12-25 03:41]
+trojan://6-FrR5YsfjfyNp6AIFZgcQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [252][US][0][TROJAN][None][mehrosaboran][2026-11-20][2026-12-25 03:41]
+trojan://humanity@172.67.149.60:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.ignitelimit.com#[TRJ] [1238][US][0][TROJAN][None][prrofile_purple][2026-09-11][2026-12-25 03:41]
+trojan://FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF@95.143.196.97:443?security=tls&alpn=h2%2Chttp%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=connect-se.mimowhat.online#[TRJ] [485][SE][0][TROJAN][None][vpn_tehran][2026-11-10][2026-12-25 03:41]
+trojan://m%69tivpn@199.232.78.160:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&alpn=http%2F1.1&insecure=0&host=m%69tivpn-m%69tivpn--mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=steamstatic.com#[TRJ] [1353][US][0][TROJAN][None][mehrosaboran][2026-11-22][2026-12-25 03:41]
+trojan://4_VfP9fKaM-3LpSVvoZuc_WUzLoCdHaA@188.241.241.236:443?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=de10.dedushka.top#[TRJ] [157][DE][0][TROJAN][None][Outline_Vpn][2026-10-23][2026-12-25 03:41]
+trojan://6-FrR5YsfjfyNp6AIFZgcQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_NU%55FiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [256][US][0][TROJAN][None][mehrosaboran][2026-11-20][2026-12-25 03:41]
+trojan://humanity@188.114.97.6:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#[TRJ] [1258][US][0][TROJAN][None][prrofile_purple][2026-10-02][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_7i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1347][US][0][TROJAN][None][prrofile_purple][2026-11-24][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@170.101.101.112:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=resources.explorecreativejobsandenhanceyourcareerportfolio.com#[TRJ] [20][US][0][TROJAN][None][vpn_tehran][2026-11-02][2026-12-25 03:41]
+trojan://c206d543-023d-46cc-9d5a-1f0f2fc16323@172.67.149.60:443?path=%2Fin-pdr&security=tls&insecure=0&host=space.byu.id.yxls.eu.cc&ech=encryptedsni.com%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=space.byu.id.yxls.eu.cc#[TRJ] [884][US][0][TROJAN][None][prrofile_purple][2026-07-30][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@193.123.232.91:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1095][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@125.192.207.63:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1030][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@162.159.15.39:8443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1073][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.157.230:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1089][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://mitivpn@167.82.64.46:443?allowInsecure=0&alpn=http%2F1.1&fp=firefox&security=tls&insecure=0&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&type=ws&host=mitivpn-mitivpn.ac.ir&sni=firefox.com#[TRJ] [1374][US][0][TROJAN][None][nofiltering2][2026-10-26][2026-12-25 03:41]
+trojan://humanity@104.16.174.6:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#[TRJ] [1178][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://ypDt8RkT7J@31.172.67.242:43118?security=tls&alpn=http/1.1&headerType=none&fp=random&type=tcp&sni=tpmwh.phooeyunfold.com#[TRJ] [1559][RU][0][TROJAN][None][IRN_VPN][2024-06-24][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@154.17.6.184:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1060][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MITIVPN@162.159.38.119:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3DWINde&security=tls&alpn=http%2F1.1&insecure=0&host=bvck-oizksj-sWin-De-C-o.Maqror.ir&fp=chrome&type=ws&allowInsecure=0&sni=Win-De-C-o.Maqror.ir#[TRJ] [536][US][0][TROJAN][None][prrofile_purple][2026-07-09][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.237.13.221:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1086][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@91.193.58.201:443?path=%2FMiTiVPN%3DNL&security=tls&alpn=http%2F1.1&insecure=0&host=PioHosting.ir&fp=firefox&type=ws&allowInsecure=0&sni=PioHosting.ir#[TRJ] [663][GB][0][TROJAN][None][prrofile_purple][2026-06-30][2026-12-25 03:41]
+trojan://MiTiVPN@151.101.56.9:443?security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---gb--s---mitivpn-1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [626][GB][0][TROJAN][None][nofiltering2][2026-09-28][2026-12-25 03:41]
+trojan://humanity@188.114.97.4:443?security=tls&sni=www.calmloud.com&type=ws&path=/assignment&Host=www.calmloud.com#[TRJ] [1253][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://telegram-id-directvpn@18.222.168.7:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1453][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://OnHLrkVqZVtZyulTwC4bHrIbW7GyUDttKVNGEYVR12Y=@192.236.151.43:443?security=tls#[TRJ] [699][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.104.80.248:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1083][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_6i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1342][US][0][TROJAN][None][mehrosaboran][2026-11-24][2026-12-25 03:41]
+trojan://MiTiVPN@104.21.5.75:443?path=%2FMiTiVPN%3DSw&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=sw-W.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=sw-W.App-Cloud.ir#[TRJ] [597][US][0][TROJAN][None][prrofile_purple][2026-07-04][2026-12-25 03:41]
+trojan://humanity@188.114.97.6:443?path=%2Fassignment&security=tls&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.pleadcourt.org&type=ws&allowInsecure=0&sni=www.pleadcourt.org#[TRJ] [1265][US][0][TROJAN][None][prrofile_purple][2026-10-02][2026-12-25 03:41]
+trojan://bpb-trojan@141.101.113.119:443?path=%2Ftr%3Fed&security=tls&host=fcspring.ggff.net&type=ws&sni=fcspring.ggff.net#[TRJ] [863][US][0][TROJAN][None][vless_vmess][2024-11-24][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_8i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1344][US][0][TROJAN][None][mehrosaboran][2026-11-24][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@103.133.240.115:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1021][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://TJCfE7Mx2YcA8kX8zg@nl1.chuqiangtou.net:4003?security=tls&type=tcp&headerType=none#[TRJ] [735][UnResolvedDomains][0][TROJAN][None][ovpn2][2023-06-19][2026-12-25 03:41]
+trojan://humanity@45.130.125.32:443?pathه=%2Fassignment&security=tls&insecure=0&host=www.calmloud.com&type=ws&allowInsecure=0&sni=www.calmloud.com#[TRJ] [1291][SC][0][TROJAN][None][SafeNet_Server][2026-06-27][2026-12-25 03:41]
+trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=looazzboijji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [786][US][0][TROJAN][None][mehrosaboran][2026-11-27][2026-12-25 03:41]
+trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=looaboi4jji.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [783][US][0][TROJAN][None][mehrosaboran][2026-11-27][2026-12-25 03:41]
+trojan://affae2e0-e84b-11ec-b09f-1239d0255272@trojan1.udpgw.com:443?security=tls#[TRJ] [819][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MITIVPN@94.140.0.40:443?path=%2FMiTiVPN%3DUsa&security=tls&alpn=http%2F1.1&insecure=0&host=Usa.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=Usa.App-Cloud.ir#[TRJ] [555][AE][0][TROJAN][None][prrofile_purple][2026-07-02][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@69.63.212.192:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1127][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://TJCfE7Mx2YcA8kX8zg@us1.chuqiangtou.net:4003?security=tls&type=tcp&headerType=none#[TRJ] [739][UnResolvedDomains][0][TROJAN][None][ovpn2][2023-06-19][2026-12-25 03:41]
+trojan://MiTiVPN@91.193.58.201:443?path=%2FMiTiVPN%3DfL&security=tls&alpn=http%2F1.1&insecure=0&host=Fl.App-Cloud.ir&fp=firefox&type=ws&allowInsecure=0&sni=fl.App-Cloud.ir#[TRJ] [665][GB][0][TROJAN][None][prrofile_purple][2026-07-02][2026-12-25 03:41]
+trojan://humanity@188.114.98.0:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#[TRJ] [1282][US][0][TROJAN][None][prrofile_purple][2026-07-08][2026-12-25 03:41]
+trojan://86957ec0-b213-433b-a43b-51f2175e0ec3@45.130.125.126:443?path=%2Fau-do&security=tls&insecure=0&host=space.byu.id.yxls.eu.cc&type=ws&allowInsecure=0&sni=space.byu.id.yxls.eu.cc#[TRJ] [368][SC][0][TROJAN][None][prrofile_purple][2026-06-22][2026-12-25 03:41]
+trojan://humanity@188.114.97.7:443?path=%2Fassignment%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&insecure=0&ech=ip.gs%2Budp%3A%2F%2F8.8.8.8&type=ws&allowInsecure=0&sni=www.ignitelimit.com#[TRJ] [1275][US][0][TROJAN][None][nofiltering2][2026-09-29][2026-12-25 03:41]
+trojan://Mitivpn@151.101.56.6:443?path=%2Fboost&security=tls&insecure=0&host=4-4-3-mitivpn.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [674][GB][0][TROJAN][None][prrofile_purple][2026-06-26][2026-12-25 03:41]
+trojan://TJCfE7Mx2YcA8kX8zg@au1.chuqiangtou.net:4003?security=tls&type=tcp&headerType=none#[TRJ] [731][UnResolvedDomains][0][TROJAN][None][ovpn2][2023-06-19][2026-12-25 03:41]
+trojan://MiTiVPN@104.19.230.21:443?path=%2FMiTiVPN%3DNL&security=tls&alpn=http%2F1.1&insecure=0&host=Nl.App-Cloud.ir&fp=firefox&type=ws&allowInsecure=0&sni=Nl.App-Cloud.ir#[TRJ] [592][US][0][TROJAN][None][prrofile_purple][2026-07-02][2026-12-25 03:41]
+trojan://MITIVPN@104.16.72.41:443?path=%2FMiTiVPN%3DDe&security=tls&alpn=http%2F1.1&insecure=0&host=De.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=De.App-Cloud.ir#[TRJ] [522][US][0][TROJAN][None][prrofile_purple][2026-07-02][2026-12-25 03:41]
+trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [787][US][0][TROJAN][None][mehrosaboran][2026-11-27][2026-12-25 03:41]
+trojan://jKRJgS7uvI@155.248.193.254:31853?security=tls#[TRJ] [1328][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://xxoo@194.156.99.39:443?security=tls#[TRJ] [1556][RU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@45.130.125.112:443?path=%2Fassignment&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=www.calmlunch.com#[TRJ] [1290][SC][0][TROJAN][None][hopev2ray][2026-06-14][2026-12-25 03:41]
+trojan://xxoo@138.124.183.226:443?security=tls#[TRJ] [1550][EE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://f181b265-5fd4-456e-ad2d-c9b0446e0d51@aafrtpfxr.jpl01i9zjfegelp.5xfsur8v62.gosdk.xyz:27001?security=tls&sni=q08m.vgraxiw73s.hasyaf.cn#[TRJ] [1142][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1345][US][0][TROJAN][None][prrofile_purple][2026-11-24][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@72.249.205.12:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1130][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://09a7c68d-3a50-4fa8-b673-9f45214ec951@45.15.157.111:443/?type=grpc&serviceName=KCuP73wj9ek6TjVeqNKUQUdee&security=tls&sni=b.irany.sbs&alpn=h2&fp=chrome#[TRJ] [7][RU][0][TROJAN][None][freeconfigv2][2023-08-29][2026-12-25 03:41]
+trojan://MITIVPN@199.232.78.160:443?path=mehrosaboram&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---ss--s---mitivpn-44s.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [550][US][0][TROJAN][None][prrofile_purple][2026-09-15][2026-12-25 03:41]
+trojan://telegram-id-directvpn@18.130.204.79:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1449][GB][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://f6b207d0-6844-11f1-ad36-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&security=tls&insecure=0&host=usa.test3.net&type=ws&allowInsecure=0&sni=usa.test3.net#[TRJ] [1153][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@207.246.97.245:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1099][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://GBEqN2BggZfFExc5pTTHUA@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_7i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [491][US][0][TROJAN][None][mehrosaboran][2026-11-22][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@38.244.25.17:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1108][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@146.75.59.186:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_6i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1338][US][0][TROJAN][None][prrofile_purple][2026-11-24][2026-12-25 03:41]
+trojan://humanity@188.114.97.6:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22lengths%22%3A%5B%220%22%2C%22104%22%5D%7D%7D%5D%7D&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#[TRJ] [1256][US][0][TROJAN][None][prrofile_purple][2026-10-03][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@64.186.252.166:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1125][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@172.67.210.215:443?path=%2Fed%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=linkkon-w.ir&fp=chrome&type=ws&allowInsecure=0&sni=linkkon-w.ir#[TRJ] [632][US][0][TROJAN][None][prrofile_purple][2026-06-17][2026-12-25 03:41]
+trojan://lDU6Jpl4nSXA-x4sWmb1LQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1341][US][0][TROJAN][None][mehrosaboran][2026-11-24][2026-12-25 03:41]
+trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?security=tls&sni=namayesh.com#[TRJ] [1001][FR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://telegram-id-privatevpns@18.132.35.140:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1487][GB][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@91.193.58.201:443?path=%2FMiTiVPN%3DfL&security=tls&alpn=http%2F1.1&insecure=0&host=PioHosting.ir&fp=firefox&type=ws&allowInsecure=0&sni=PioHosting.ir#[TRJ] [666][GB][0][TROJAN][None][prrofile_purple][2026-06-30][2026-12-25 03:41]
+trojan://humanity@188.114.96.3:443?path=%2Fassignment&security=tls&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com#[TRJ] [1252][US][0][TROJAN][None][hopev2ray][2026-06-14][2026-12-25 03:41]
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36401?security=tls#[TRJ] [853][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://c60fbf90-4b55-11ed-b935-225401db9d57@51.75.76.22:443?security=tls#[TRJ] [895][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@140.238.17.157:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1039][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@172.67.74.47:443?path=%2FMiTiVPN%3Dfll&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=F-ll.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=F-ll.App-Cloud.ir#[TRJ] [634][US][0][TROJAN][None][prrofile_purple][2026-07-04][2026-12-25 03:41]
+trojan://xstack-1718-9761-freevpn@cdn-gr-3.goldaccess.xyz:1935?security=tls#[TRJ] [1547][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://8e107680-6844-11f1-a5dc-1239d0255272@news.microsoft.com:443?path=%2Fhowdy&security=tls&insecure=0&host=uk1.test3.net&type=ws&allowInsecure=0&sni=uk1.test3.net#[TRJ] [399][US][0][TROJAN][None][prrofile_purple][2026-06-14][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@172.64.148.248:8443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1088][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://mainssh-niwrhf87@108.61.171.167:443?security=tls&sni=getgrpc.mainssh.xyz&type=grpc&serviceName=trojangrpc#[TRJ] [1364][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://a1b16d10-4f43-4dd9-8c4f-52065b2b0910@212.90.123.133:28443?security=tls#[TRJ] [806][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=loosnsj5aboijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [792][US][0][TROJAN][None][prrofile_purple][2026-11-27][2026-12-25 03:41]
+trojan://humanity@104.16.71.213:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#[TRJ] [1179][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://6-FrR5YsfjfyNp6AIFZgcQ@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [257][US][0][TROJAN][None][flyv2ray][2026-11-21][2026-12-25 03:41]
+trojan://MiTiVPN@167.82.64.120:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn--mitivpn.ac.ir&fp=chrome&type=ws&allowInsecure=0&sni=firefox.com#[TRJ] [630][US][0][TROJAN][None][prrofile_purple][2026-10-30][2026-12-25 03:41]
+trojan://humanity@104.18.22.208:443?security=tls&sni=www.multiplydose.com&type=ws&path=/assignment&Host=www.multiplydose.com#[TRJ] [1205][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@104.16.72.41:443?path=%2FMiTiVPN%3DSe&security=tls&alpn=http%2F1.1&insecure=0&host=sw.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=sw.App-Cloud.ir#[TRJ] [588][US][0][TROJAN][None][prrofile_purple][2026-07-02][2026-12-25 03:41]
+trojan://ON38567014@13.38.35.46:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=lucky-marmot.rooster465.autos#[TRJ] [697][FR][0][TROJAN][None][prrofile_purple][2026-07-25][2026-12-25 03:41]
+trojan://m%69tivpn@167.82.64.7:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn.talk&fp=firefox&type=ws&allowInsecure=0&sni=steamstatic.com#[TRJ] [1352][US][0][TROJAN][None][mehrosaboran][2026-11-17][2026-12-25 03:41]
+trojan://qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3@186.241.106.5:443?security=tls#[TRJ] [1434][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@104.17.177.143:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#[TRJ] [1184][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://Mitivpn@151.101.56.6:443?path=%2Ffast-speed&security=tls&insecure=0&host=4-4-3-mitivpn.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [676][GB][0][TROJAN][None][prrofile_purple][2026-06-26][2026-12-25 03:41]
+trojan://humanity@104.16.174.185:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#[TRJ] [1171][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0@45.64.22.55:443?security=tls&sni=stutter.freetrade.link#[TRJ] [478][MO][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://G0qdIpSMbEuknfkNxW7VujZ229kvyuRs@46.203.233.127:8447?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=dl3560.static.tv-av.fun#[TRJ] [487][DE][0][TROJAN][None][proxy_mtm][2026-12-16][2026-12-25 03:41]
+trojan://mitivpn@199.232.78.160:443?path=%2F%3FDailyConfigs--DailyConfigs--DailyConfigs%3Fed%3D2048&fp=chrome&type=ws&allowInsecure=0&sni=community.fastly.steamstatic.com&insecure=0&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&security=tls&host=mitivpn-mitivpn.ac.ir&alpn=http%2F1.1#[TRJ] [1394][US][0][TROJAN][None][nofiltering2][2026-10-26][2026-12-25 03:41]
+trojan://f0eb8c92ce8946aaba856569cff1a16b@216.106.186.33:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=resources.findlocaljobnetworkandbuildcommunityconnections.com#[TRJ] [1140][US][0][TROJAN][None][vpn_tehran][2026-11-12][2026-12-25 03:41]
+trojan://fd3896bc-6d81-4e6a-9409-80399e13899e@188.114.97.7:443/?type=grpc&serviceName=WgchkUHTmJ26rVDcsK7MwrTSdV&security=tls&sni=b.8333ht.eu.org&alpn=h2&fp=chrome#[TRJ] [1158][US][0][TROJAN][None][freeconfigv2][2023-08-30][2026-12-25 03:41]
+trojan://mitivpn@199.232.78.188:443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---gb--s---mitivpn-1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [1400][US][0][TROJAN][None][nofiltering2][2026-10-01][2026-12-25 03:41]
+trojan://jcTG9WSWMJAmR4rv10xpww@199.232.78.159:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [1329][US][0][TROJAN][None][mehrosaboran][2026-11-13][2026-12-25 03:41]
+trojan://telegram-id-privatevpns@35.177.201.76:22222?security=tls#[TRJ] [1504][GB][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://mitivpn@167.82.64.46:443?insecure=0&type=ws&host=mitivpn-mitivpn.ac.ir&path=%2F%3FDailyConfigs--DailyConfigs--DailyConfigs%3Fed%3D2048&security=tls&sni=firefox.com&fp=chrome&allowInsecure=0&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=http%2F1.1#[TRJ] [1375][US][0][TROJAN][None][nofiltering2][2026-10-26][2026-12-25 03:41]
+trojan://GBEqN2BggZfFExc5pTTHUA@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_10i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [488][US][0][TROJAN][None][mehrosaboran][2026-11-22][2026-12-25 03:41]
+trojan://humanity@104.18.152.229:443?security=tls&sni=www.ignitelimit.com&type=ws&path=/assignment&Host=www.ignitelimit.com#[TRJ] [1202][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@216.152.147.48:443?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=courses.connectingpeoplewithgreatjobs.com#[TRJ] [47][CA][0][TROJAN][None][vpn_tehran][2026-11-05][2026-12-25 03:41]
+trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?type=raw&security=tls&sni=hk.catxstar.com&alpn=http%2F1.1&fp=chrome&headertype=none#[TRJ] [361][HK][0][TROJAN][None][DeamNet_Proxy][2026-12-19][2026-12-25 03:41]
+trojan://MITIVPN@172.67.71.247:443?path=%2FMiTiVPN%3DDE&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&insecure=0&host=Ger.App-Cloud.ir&fp=chrome&type=ws&allowInsecure=0&sni=Ger.App-Cloud.ir#[TRJ] [545][US][0][TROJAN][None][prrofile_purple][2026-07-04][2026-12-25 03:41]
+trojan://d4e41ff772c7fd45@23.247.137.70:3389?security=tls#[TRJ] [955][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://UX82473651@13.230.139.12:443?security=tls#[TRJ] [746][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@104.18.35.86:443?path=%2Fassignment&security=tls&alpn=http%2F1.1&insecure=0&host=www.volumerOot.coM.&type=ws&allowInsecure=0&sni=www.volumerOot.coM.#[TRJ] [1209][US][0][TROJAN][None][Outline_Vpn][2026-10-20][2026-12-25 03:41]
+trojan://auRVImItMy7CqRAY7FC8Wg@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=copy_az_channel_N%55FiLTER_8i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [826][US][0][TROJAN][None][mehrosaboran][2026-11-18][2026-12-25 03:41]
+trojan://telegram-id-directvpn@3.129.217.93:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1454][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@153.121.76.150:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[TRJ] [1055][JP][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://fd3896bc-6d81-4e6a-9409-80399e13899e@104.237.252.34:443/?type=grpc&serviceName=WgchkUHTmJ26rVDcsK7MwrTSdV&security=tls&sni=a.8333ht.eu.org&alpn=h2&fp=chrome#[TRJ] [1157][US][0][TROJAN][None][freeconfigv2][2023-08-30][2026-12-25 03:41]
+trojan://b57f94c6-7385-47f7-9c8a-55de6098bd2b@zzjp01.fuqiangren.com:20220?security=tls#[TRJ] [838][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://MiTiVPN@151.101.110.219:443?path=%2Fde%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=cdn2-mitivpn.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [614][US][0][TROJAN][None][prrofile_purple][2026-06-24][2026-12-25 03:41]
+trojan://dh-Ws-YoJIgTYLZ-A5VljeduVse-vhDl7Q@185.137.157.138:443?security=tls#[TRJ] [988][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://n-S5Kuz58YgwljisuLEJltip2OWf1ourWz@185.137.157.154:443?security=tls&sni=fra154.clientfirewall.click#[TRJ] [1407][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://mI7wiFfe88IJluAcsjrTeA@6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir:4075?type=tcp&security=tls&sni=e2295065d9dfa0c4.valfena.ir#[TRJ] [1358][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://b9b55277-010a-48de-8ad9-0fa1bb7de676@bauhinia01.abzoones.xyz:36116?security=tls#[TRJ] [848][AU][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://Z-jckziI1rW4yrUMorrv0Q@ipfast.kingmna.com:443?pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2FTELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER-TELEGRAM-%40N%55FiLTER&security=tls&insecure=0&host=looasaaa2boijji.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [784][US][0][TROJAN][None][mehrosaboran][2026-11-27][2026-12-25 03:41]
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com#[TRJ] [933][US][0][TROJAN][None][flyv2ray][2026-12-14][2026-12-25 03:41]
+trojan://mitivpn@199.232.78.188:443?path=%40rzea8pppooopppppppp&security=tls&alpn=http%2F1.1&insecure=0&host=mitivpn---gb--s---mitivpn-1.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=ssl.fastly.com#[TRJ] [1401][US][0][TROJAN][None][nofiltering2][2026-10-01][2026-12-25 03:41]
+trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#[TRJ] [474][DE][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://e0d44ae7-cb7d-4acc-a8c0-9861a6f5eaad@51.91.11.29:80?security=tls&sni=softsaaz.ir#[TRJ] [1002][FR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://6202b230-417c-4d8e-b624-0f71afa9c75d@104.18.12.149:443?path=%2F&security=tls&alpn=http%2F1.1&insecure=0&host=sni.111000.dynv6.net&type=ws&allowInsecure=0&sni=sni.111000.dynv6.net#[TRJ] [259][US][0][TROJAN][None][daredevill_404][2026-04-14][2026-12-25 03:41]
+trojan://MiTiVPN@45.130.125.2:443?path=%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%2F---%40MiTiVPN%3Dsw&security=tls&alpn=http%2F1.1&insecure=0&host=sw-www-w.Maqror.ir&fp=chrome&type=ws&allowInsecure=0&sni=bsw-wwlslw-w.Maqror.ir#[TRJ] [651][SC][0][TROJAN][None][prrofile_purple][2026-07-07][2026-12-25 03:41]
+trojan://MiTiVPN@188.114.97.6:443?path=%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2Fdde---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN%2F---%40MiTiVPN---%40MiTiVPN&security=tls&alpn=http%2F1.1&insecure=0&host=nlls-MiTiVPN--MiTiVPN--MiTiVPN---MiTiVPN--MiTiVPN--MiTiVPN.mitiVpN.lIfeStyLe&fp=chrome&type=ws&allowInsecure=0&sni=Nl1-MiTiVPN--MiTiVPN--MiTiVPN---MiTiVPN--MiTiVPN--MiTiVPN.mitiVpN.lIfeStyLe#[TRJ] [637][US][0][TROJAN][None][prrofile_purple][2026-08-08][2026-12-25 03:41]
+trojan://duaR-NjjdGGLeZ%2BW6j%3D3NY46vZW%2BzyMD1z@89.125.95.152:11300?security=tls&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=www.toughapp.click#[TRJ] [998][CH][0][TROJAN][None][hopev2ray][2026-06-14][2026-12-25 03:41]
+trojan://GBEqN2BggZfFExc5pTTHUA@ipfast.kingmna.com:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&insecure=0&host=copy_az_channel_NUFiLTER_17i.global.ssl.fastly.net.&type=ws&allowInsecure=0&sni=cdn.akamai.steamstatic.com#[TRJ] [493][US][0][TROJAN][None][Capoit][2026-11-23][2026-12-25 03:41]
+trojan://f282b878-8711-45a1-8c69-5564172123c1@172.67.181.173:443?path=%2FStupid-World%2F103.106.228.126-2053%23Join---MARAMBASHI---Join---MARAMBASHI%3Fed%3D2560&security=tls&host=vpn.stupidworld.web.id&fp=chrome&type=ws&sni=vpn.stupidworld.web.id#[TRJ] [1146][US][0][TROJAN][None][v2rayngvp][2025-08-10][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@132.145.91.181:8443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1033][KR][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@198.62.62.23:443?security=tls&sni=www.calmlunch.com&type=ws&path=/assignment&Host=www.calmlunch.com#[TRJ] [1287][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@172.64.152.23:443?path=%2Fassignment&security=tls&insecure=0&host=www.creationlong.org&type=ws&allowInsecure=0&sni=www.creationlong.org#[TRJ] [1230][US][0][TROJAN][None][FalconPolV2rayNG][2026-02-15][2026-12-25 03:41]
+trojan://telegram-id-directvpn@44.211.71.82:22222?security=tls&sni=trj.rollingnext.co.uk#[TRJ] [1472][US][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://f282b878-8711-45a1-8c69-5564172123c1@172.67.181.173:443?path=%2FStupid-World%2F103.106.228.126-2053&security=tls&host=vpn.stupidworld.web.id&fp=chrome&type=ws&sni=vpn.stupidworld.web.id#[TRJ] [1148][US][0][TROJAN][None][v2rayngvp][2025-08-12][2026-12-25 03:41]
+trojan://humanity@172.64.152.23:443?path=%2Fassignment&insecure=0&host=www.calmlunch.com&type=ws&allowInsecure=0&sni=www.calmlunch.com&security=tls#[TRJ] [1229][US][0][TROJAN][None][nofiltering2][2026-11-01][2026-12-25 03:41]
+trojan://mitivpn@104.16.72.70:443?path=index.php%3Dmitivpn&security=tls&alpn=http%2F1.1&insecure=0&host=linkkon-a.ir&fp=chrome&type=ws&allowInsecure=0&sni=linkkon-a.ir#[TRJ] [1370][US][0][TROJAN][None][prrofile_purple][2026-06-16][2026-12-25 03:41]
+trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@209.33.166.199:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[TRJ] [1100][HK][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://humanity@104.16.174.12:443?path=%2Fassignment&security=tls&insecure=0&host=www.ignitelimit.com&type=ws&allowInsecure=0&sni=www.ignitelimit.com#[TRJ] [1167][US][0][TROJAN][None][hopev2ray][2026-06-11][2026-12-25 03:41]
